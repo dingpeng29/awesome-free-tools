@@ -242,6 +242,7 @@
 | [IT-Tools](https://it-tools.tech) | 30+ | 开源自部署工具箱 | ✅ 可自部署 |
 | [DevUtils](https://devutils.com) | 20+ | macOS 原生应用 | ✅ 完全本地 |
 | [He3](https://he3.app) | 200+ | 客户端工具箱 | ✅ 完全本地 |
+| [Super Utility Hub](https://superhubutils.netlify.app) | 118 | PDF/金融/开发/图片/音频/文本/时间/换算 8 大分类（英文站） | ✅ 完全本地 |
 
 ---
 
